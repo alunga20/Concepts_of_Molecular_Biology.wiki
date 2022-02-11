@@ -11,6 +11,8 @@ Nucleic acids are composed of nucleotide monomers which are linked into a single
     * This results in a phosphodiester bond forming between the two nucleotides (and water is produced as a by-product)
     * Successive condensation reactions result in the formation of long polynucleotide strands
 
+![image](https://cdn.kastatic.org/ka-perseus-images/45a47e681ff04f87499a907399d7a32a61b75285.svg)
+
 
 Two polynucleotide chains of DNA are held together via hydrogen bonding between complementary nitrogenous bases
 
